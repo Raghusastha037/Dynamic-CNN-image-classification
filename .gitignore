@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# ML models (IMPORTANT)
+saved_models/
+*.h5
+*.keras
+
+# Dataset (IMPORTANT)
+dataset/
+
+# OS
+.DS_Store
+Thumbs.db
